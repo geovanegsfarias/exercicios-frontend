@@ -3,12 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project: Rock, Paper and Scissor</title>
+    <title>Project: Rock, Paper and Scissors</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <script src="script.js" defer></script>
 
-    <script src="script.js">
-    </script>
+    <div class="flex-container">
+        <div class="btn-container">
+            <button id="btn-rock">Rock</button>
+            <button id="btn-paper">Paper</button>
+            <button id="btn-scissors">Scissors</button>
+        </div>
+
+        <div class="results">
+            <p class="round-result">Choose between rock, paper, and scissors.</p>
+            <p class="score">Your score: 0 - Computer score: 0</p>
+            <p class="game-result">The first to reach 5 points wins the game.</p>
+        </div>
+
+        <button id="btn-restart" disabled>Play again!</button>
+    </div>
 
 </body>
 </html>
