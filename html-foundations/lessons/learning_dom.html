@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <div class="display"></div>
+        <div class="controls"></div>
+    </div>
+
+    <script>
+
+        const container = document.querySelector("#container");
+
+        const display = container.firstElementChild;
+        console.log(display);
+
+        // criando elemento div
+        const div = document.createElement("div");
+
+        div.style.color = "blue";
+
+        div.setAttribute("style", "color: blue; background: green;");
+
+        div.setAttribute("id", "theDiv");
+
+        div.textContent = "Hello World!";
+
+        div.innerHTML = "<span>Hello World!</span>";
+
+        container.appendChild(div);
+
+
+    </script>
+</body>
+</html>
